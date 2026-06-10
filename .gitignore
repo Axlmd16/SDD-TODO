@@ -1,0 +1,51 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Extensiones compiladas
+*.so
+
+# Bases de datos locales
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Variables de entorno
+.env
+.env.*
+
+# Configuración de VS Code
+.vscode/
+
+# Configuración de PyCharm
+.idea/
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Cobertura y testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checkers y linters
+.mypy_cache/
+.ruff_cache/
+
+# Distribución y empaquetado
+build/
+dist/
+*.egg-info/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
